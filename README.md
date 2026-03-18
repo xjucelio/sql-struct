@@ -62,8 +62,3 @@ python to_migration.py
 
 *Note: After running the script, a `migration.sql` file will be generated in the respective folder. You can then copy the contents of that file and execute it in your SQL Server IDE (like SSMS or Azure Data Studio).*
 
-## 💡 Next Steps for your Study
-
-1.  Try adding a new table, like `Reviews` (linked to `Products` and `Customers`).
-2.  Write a query using `GROUP BY` to find the total sales per category.
-3.  Modify the stored procedure to check if a user exists before placing an order.
